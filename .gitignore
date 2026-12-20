@@ -15,6 +15,7 @@ dist/
 
 # FFmpeg (external executable)
 ffmpeg.exe
+ffprobe.exe
 
 # Environment & IDE
 .env
